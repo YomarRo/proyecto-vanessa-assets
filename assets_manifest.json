@@ -1,0 +1,291 @@
+{
+  "repository": "YomarRo/proyecto-vanessa-assets",
+  "base_raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main",
+  "assets": [
+    {
+      "id": "01_escena_principal_vanessa",
+      "role": "Escena de referencia / portada / estilo visual",
+      "description": "Portada del juego, pantalla de inicio y referencia de paleta (cielo azul, montañas, plataformas verdes con tierra, moneda dorada, corazón rojo, Vanessa saludando).",
+      "frames": 1,
+      "original_jpg": {
+        "path": "assets/01_escena_principal_vanessa.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/01_escena_principal_vanessa.jpg",
+        "width": 1376,
+        "height": 768
+      }
+    },
+    {
+      "id": "02_spritesheet_correr_normal",
+      "role": "Estado estable (correr/caminar normal)",
+      "description": "Animación en bucle de 8 frames secuenciales de Vanessa corriendo en estado emocional estable tras tomar su medicación.",
+      "frames": 8,
+      "original_jpg": {
+        "path": "assets/02_spritesheet_correr_normal.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/02_spritesheet_correr_normal.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/02_spritesheet_correr_normal.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/02_spritesheet_correr_normal.png",
+        "width": 1424,
+        "height": 278,
+        "frame_width": 178,
+        "frame_height": 278,
+        "layout": "horizontal_strip_8x1"
+      }
+    },
+    {
+      "id": "03_spritesheet_saltar",
+      "role": "Salto estándar",
+      "description": "Secuencia de 7 frames: 0=agacharse/impulso, 1-2=ascenso, 3=punto más alto, 4=descenso, 5=aterrizaje, 6=recuperación.",
+      "frames": 7,
+      "original_jpg": {
+        "path": "assets/03_spritesheet_saltar.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/03_spritesheet_saltar.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/03_spritesheet_saltar.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/03_spritesheet_saltar.png",
+        "width": 1547,
+        "height": 529,
+        "frame_width": 221,
+        "frame_height": 529,
+        "layout": "horizontal_strip_7x1"
+      }
+    },
+    {
+      "id": "04_spritesheet_tomar_pastilla_curarse",
+      "role": "Acción de tomar pastilla y estabilizarse",
+      "description": "Secuencia de 6 frames: 0=cansada con cápsula en mano, 1=lleva pastilla, 2=toma pastilla, 3-4=traga y se alivia, 5=curada/estable con brillos verdes (+).",
+      "frames": 6,
+      "original_jpg": {
+        "path": "assets/04_spritesheet_tomar_pastilla_curarse.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/04_spritesheet_tomar_pastilla_curarse.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/04_spritesheet_tomar_pastilla_curarse.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/04_spritesheet_tomar_pastilla_curarse.png",
+        "width": 1710,
+        "height": 388,
+        "frame_width": 285,
+        "frame_height": 388,
+        "layout": "horizontal_strip_6x1"
+      }
+    },
+    {
+      "id": "05_spritesheet_correr_enojada",
+      "role": "Episodio de ira sin razón",
+      "description": "Animación en bucle de 6 frames con expresión furiosa. Usar cuando emerge episodio de ira (salto automático constante, jugador solo controla dirección X).",
+      "frames": 6,
+      "original_jpg": {
+        "path": "assets/05_spritesheet_correr_enojada.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/05_spritesheet_correr_enojada.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/05_spritesheet_correr_enojada.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/05_spritesheet_correr_enojada.png",
+        "width": 1446,
+        "height": 346,
+        "frame_width": 241,
+        "frame_height": 346,
+        "layout": "horizontal_strip_6x1"
+      }
+    },
+    {
+      "id": "06_spritesheet_caminar_cansada",
+      "role": "Episodio de insomnio / agotamiento",
+      "description": "Animación en bucle de 8 frames con ojeras y postura encorvada. Usar en episodio de insomnio (lentitud + efecto visual borroso; se cura con Risperidona).",
+      "frames": 8,
+      "original_jpg": {
+        "path": "assets/06_spritesheet_caminar_cansada.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/06_spritesheet_caminar_cansada.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/06_spritesheet_caminar_cansada.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/06_spritesheet_caminar_cansada.png",
+        "width": 1520,
+        "height": 320,
+        "frame_width": 190,
+        "frame_height": 320,
+        "layout": "horizontal_strip_8x1"
+      }
+    },
+    {
+      "id": "07_spritesheet_correr_asustada",
+      "role": "Crisis / ansiedad / pánico / daño",
+      "description": "Animación secuencial de 7 frames con sudor y pánico. Útil cuando está en crisis sin litio, cerca de peligro o en alerta.",
+      "frames": 7,
+      "original_jpg": {
+        "path": "assets/07_spritesheet_correr_asustada.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/07_spritesheet_correr_asustada.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/07_spritesheet_correr_asustada.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/07_spritesheet_correr_asustada.png",
+        "width": 1470,
+        "height": 278,
+        "frame_width": 210,
+        "frame_height": 278,
+        "layout": "horizontal_strip_7x1"
+      }
+    },
+    {
+      "id": "08_spritesheet_correr_feliz",
+      "role": "Episodio de manía (euforia)",
+      "description": "Animación en bucle de 8 frames corriendo con brazos arriba muy alegre. Usar durante episodio de manía (corre sola sin control horizontal, solo puede saltar).",
+      "frames": 8,
+      "original_jpg": {
+        "path": "assets/08_spritesheet_correr_feliz.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/08_spritesheet_correr_feliz.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/08_spritesheet_correr_feliz.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/08_spritesheet_correr_feliz.png",
+        "width": 1616,
+        "height": 295,
+        "frame_width": 202,
+        "frame_height": 295,
+        "layout": "horizontal_strip_8x1"
+      }
+    },
+    {
+      "id": "09_spritesheet_correr_emocionada",
+      "role": "Euforia intensa / aceleración maníaca / victoria",
+      "description": "Secuencia de 6 frames con expresión de emoción extrema y salto final. Ideal para transición a manía o celebración al recoger recompensa/completar tramo.",
+      "frames": 6,
+      "original_jpg": {
+        "path": "assets/09_spritesheet_correr_emocionada.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/09_spritesheet_correr_emocionada.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/09_spritesheet_correr_emocionada.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/09_spritesheet_correr_emocionada.png",
+        "width": 1470,
+        "height": 319,
+        "frame_width": 245,
+        "frame_height": 319,
+        "layout": "horizontal_strip_6x1"
+      }
+    },
+    {
+      "id": "10_spritesheet_caminar_triste",
+      "role": "Episodio de depresión (fase 1)",
+      "description": "Animación en bucle de 8 frames caminando cabizbaja. Usar en depresión (velocidad muy ralentizada, salto deshabilitado).",
+      "frames": 8,
+      "original_jpg": {
+        "path": "assets/10_spritesheet_caminar_triste.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/10_spritesheet_caminar_triste.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/10_spritesheet_caminar_triste.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/10_spritesheet_caminar_triste.png",
+        "width": 1536,
+        "height": 367,
+        "frame_width": 192,
+        "frame_height": 367,
+        "layout": "horizontal_strip_8x1"
+      }
+    },
+    {
+      "id": "11_spritesheet_caminar_llorando",
+      "role": "Episodio de depresión severa (fase 2 / llanto)",
+      "description": "Animación en bucle de 8 frames caminando llorando. Usar cuando la depresión se profundiza o lleva tiempo sin estabilizarse.",
+      "frames": 8,
+      "original_jpg": {
+        "path": "assets/11_spritesheet_caminar_llorando.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/11_spritesheet_caminar_llorando.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/11_spritesheet_caminar_llorando.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/11_spritesheet_caminar_llorando.png",
+        "width": 1600,
+        "height": 337,
+        "frame_width": 200,
+        "frame_height": 337,
+        "layout": "horizontal_strip_8x1"
+      }
+    },
+    {
+      "id": "12_item_pastilla_R_rosa",
+      "role": "Ítem: Risperidona (R +)",
+      "description": "Cápsula rosa/blanca con letra R y +. Se usa para quitar el episodio de insomnio (y estabilizar crisis).",
+      "frames": 1,
+      "original_jpg": {
+        "path": "assets/12_item_pastilla_R_rosa.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/12_item_pastilla_R_rosa.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/12_item_pastilla_R_rosa.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/12_item_pastilla_R_rosa.png",
+        "width": 628,
+        "height": 574,
+        "frame_width": 628,
+        "frame_height": 574,
+        "layout": "horizontal_strip_1x1"
+      }
+    },
+    {
+      "id": "13_item_pastilla_Li_azul",
+      "role": "Ítem: Litio (Li)",
+      "description": "Cápsula azul brillante con símbolo Li. Consumo periódico obligatorio para mantener a Vanessa en modo estable y evitar manía, ira o depresión.",
+      "frames": 1,
+      "original_jpg": {
+        "path": "assets/13_item_pastilla_Li_azul.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/13_item_pastilla_Li_azul.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/13_item_pastilla_Li_azul.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/13_item_pastilla_Li_azul.png",
+        "width": 604,
+        "height": 608,
+        "frame_width": 604,
+        "frame_height": 608,
+        "layout": "horizontal_strip_1x1"
+      }
+    },
+    {
+      "id": "14_item_libro_magico",
+      "role": "Recompensa de nivel: El Diario de Layla",
+      "description": "Libro azul marino con bordes dorados y marcapáginas rojo. Recompensa al completar el Nivel 1.",
+      "frames": 1,
+      "original_jpg": {
+        "path": "assets/14_item_libro_magico.jpg",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/assets/14_item_libro_magico.jpg",
+        "width": 1376,
+        "height": 768
+      },
+      "transparent_png": {
+        "path": "sprites/14_item_libro_magico.png",
+        "raw_url": "https://raw.githubusercontent.com/YomarRo/proyecto-vanessa-assets/main/sprites/14_item_libro_magico.png",
+        "width": 905,
+        "height": 697,
+        "frame_width": 905,
+        "frame_height": 697,
+        "layout": "horizontal_strip_1x1"
+      }
+    }
+  ]
+}
